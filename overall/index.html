@@ -548,10 +548,6 @@ html.np-leaving .showcase-shell{transform:scale(.985) translateY(-8px);opacity:0
         <p>OVERALL — 10 сильнейших игроков СНГ (LT2–HT1). LT3+ — отдельный рейтинг для игроков уровня LT3–HT3.</p>
       </div>
       <div class="np-faq-item">
-        <h4>Что такое Hall of Fame?</h4>
-        <p>Зал славы с архивом прошлых сезонов и текущим списком претендентов.</p>
-      </div>
-      <div class="np-faq-item">
         <h4>Откуда берутся тиры и как попасть в рейтинг?</h4>
         <p>Тиры синхронизируются с CISTiers и MyTiers. Заявки и вопросы по рейтингу принимаются в нашем Discord.</p>
       </div>
@@ -1457,8 +1453,7 @@ initSideRays();
   var canvas=document.getElementById('starfield-canvas');if(!canvas)return;
   var ctx=canvas.getContext('2d'),W=1,H=1,DPR=Math.min(window.devicePixelRatio||1,2),flakes=[],mx=0,my=0,tx=0,ty=0;
   var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var isHall=/^\/hall/i.test(location.pathname);
-  var rgb=isHall?'255,222,126':'232,242,255';
+  var rgb='232,242,255';
   var sprites=[];
   function makeFlake(kind){
     var c=document.createElement('canvas'),S=44,cx=S/2,g=c.getContext('2d');
